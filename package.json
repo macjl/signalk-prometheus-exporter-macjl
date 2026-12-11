@@ -34,5 +34,10 @@
   },
   "devDependencies": {
     "standard": "^17.1.2"
+  },
+  "overrides": {
+    "file-entry-cache@6.0.1": {
+      "flat-cache": "4.0.1"
+    }
   }
 }
