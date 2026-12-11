@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 - 2026-12-11
+
+- Update the development dependencies `cross-spawn`, `brace-expansion`, and `js-yaml` to patched versions.
+- Remove vulnerable `glob` from the lint toolchain by updating `flat-cache` to a version that no longer depends on `rimraf`.
+- No changes to exporter behavior, configuration, or runtime dependencies.
+
 ## 0.3.0 - 2026-09-11
 
 - Add an exporter session start metric for VictoriaMetrics alert rules that need to ignore event-driven states received before the current Signal K/plugin session.
